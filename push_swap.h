@@ -7,5 +7,10 @@
 
 char **ft_split(char const *s, int (*func)(char));
 int	ft_atoi(char *str, int *result);
+int	is_witespace(char c);
+int	is_num(char c);
+int	counter(int argc, char **argv);
+int	is_valid_token(char *token);
+void	free_tokens(char **tokens);
 
 #endif

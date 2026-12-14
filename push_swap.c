@@ -1,48 +1,50 @@
+/* ************************************************************************** */
+/*                                                                            */
+/*                                                        :::      ::::::::   */
+/*   push_swap.c                                        :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: abghiel <abghiel@student.1337.ma>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/12/14 16:35:45 by abghiel           #+#    #+#             */
+/*   Updated: 2026/12/14 16:44:33 by abghiel          ###   ########.fr       */
+/*                                                                            */
+/* ************************************************************************** */
+
 #include "push_swap.h"
-#include <stdio.h>
-#include <limits.h>
-#include <unistd.h>
+
+int	has_duplicates(int *arry, int count)
+{
+	int	i;
+	int	*tmp;
+
+	i = 0;
+	while (count > i)
+	{
+		tmp = arry;
+		i = 0;
+		while (count > i)
+		{
+			
+		}
+		arry++;
+		i++;
+	}
+}
 
 int	main(int argc, char **argv)
 {
 	int	count;
-	int	i;
 	int	*arry;
-	char	**token;
-	char	**tmp;
-	int	j;
-	int	res;
+	int	i;
+
 	//count
-	count = counter(argc, argv);
-	if (count == -1)
+	if ((count = counter(argc, argv)) == -1)
 		return (1);
-	arry = malloc(sizeof(int) * count);
-	if (!arry)
-		return (1);
+
 	//parse & store
-	i = 1;
-	j = 0;
-	while (argc > i)
-	{
-		token = ft_split(argv[i], is_witespace);
-		if (!token)
-			return (free(arry), 1);
-		tmp = token;
-		while (*tmp != NULL)
-		{
-			//parse
-			if (is_valid_token(*tmp) == 0)
-				return (free_tokens(token), free(arry), 1);
-			//store
-			if (ft_atoi(*tmp, &res) == 0)
-				return (free_tokens(token), free(arry), 1);
-			arry[j] = res;
-			j++;
-			tmp++;	
-		}
-		free_tokens(token);
-		i++;
-	}
+	if ((arry = parce_store(argc, argv, count)) == NULL)
+		return (1);
+
 	//testing	
 	printf("count : [%d]\n", count);
 	i = 0;

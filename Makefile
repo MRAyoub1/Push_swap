@@ -3,7 +3,7 @@ NAME = push_swap
 CC = cc
 CFLAGS = -Wall -Wextra -Werror
 
-SRCS = push_swap.c split.c atoi.c is_num.c is_whitespace.c counter.c is_valid_token.c free_tokens.c parce_store.c
+SRCS = push_swap.c split.c atoi.c is_num.c is_whitespace.c counter.c is_valid_token.c free_tokens.c parce_store.c has_duplicates.c disorder.c
 
 OBJS = $(SRCS:.c=.o)
 

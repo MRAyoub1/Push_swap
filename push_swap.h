@@ -14,5 +14,7 @@ int	counter(int argc, char **argv);
 int	is_valid_token(char *token);
 void	free_tokens(char **tokens);
 int	*parce_store(int argc, char **argv, int count);
+int	has_duplicates(int *arry, int count);
+double	disorder(int *arry, int count);
 
 #endif
